@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/splash_gradient_end"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp">
+
+        <ImageView
+            android:id="@+id/image_logo"
+            android:layout_width="@dimen/findme_logo_size_auth"
+            android:layout_height="@dimen/findme_logo_size_auth"
+            android:layout_marginTop="@dimen/auth_logo_margin_top"
+            android:contentDescription="@string/app_name"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_findme_logo" />
+
+        <TextView
+            android:id="@+id/text_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/auth_horizontal_margin"
+            android:layout_marginTop="@dimen/auth_logo_to_title_gap"
+            android:layout_marginEnd="@dimen/auth_horizontal_margin"
+            android:text="@string/auth_welcome_title"
+            android:textAlignment="center"
+            android:textAppearance="@style/TextAppearance.FindMe.AuthHeadline"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/image_logo"
+            tools:text="Welcome Back" />
+
+        <TextView
+            android:id="@+id/text_subtitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/auth_horizontal_margin"
+            android:layout_marginTop="@dimen/auth_title_to_subtitle_gap"
+            android:layout_marginEnd="@dimen/auth_horizontal_margin"
+            android:text="@string/auth_subtitle"
+            android:textAlignment="center"
+            android:textAppearance="@style/TextAppearance.FindMe.AuthSubtitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/text_title"
+            tools:text="Log in to continue" />
+
+        <TextView
+            android:id="@+id/label_email"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/auth_horizontal_margin"
+            android:layout_marginTop="@dimen/auth_subtitle_to_form_gap"
+            android:layout_marginEnd="@dimen/auth_horizontal_margin"
+            android:text="@string/auth_label_email"
+            android:textAppearance="@style/TextAppearance.FindMe.AuthLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/text_subtitle" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/input_layout_email"
+            style="@style/Widget.FindMe.TextInputLayout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/auth_horizontal_margin"
+            android:layout_marginTop="@dimen/auth_label_to_field_gap"
+            android:layout_marginEnd="@dimen/auth_horizontal_margin"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/label_email"
+            app:startIconDrawable="@drawable/ic_paw_field"
+            app:startIconMinSize="@dimen/auth_field_icon_size"
+            app:startIconScaleType="centerInside">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edit_email"
+                style="@style/Widget.FindMe.TextInputEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/auth_email_hint"
+                android:inputType="textEmailAddress"
+                android:importantForAutofill="yes"
+                android:autofillHints="emailAddress" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:id="@+id/label_password"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/auth_horizontal_margin"
+            android:layout_marginTop="@dimen/auth_field_group_spacing"
+            android:layout_marginEnd="@dimen/auth_horizontal_margin"
+            android:text="@string/auth_label_password"
+            android:textAppearance="@style/TextAppearance.FindMe.AuthLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/input_layout_email" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/input_layout_password"
+            style="@style/Widget.FindMe.TextInputLayout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/auth_horizontal_margin"
+            android:layout_marginTop="@dimen/auth_label_to_field_gap"
+            android:layout_marginEnd="@dimen/auth_horizontal_margin"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/label_password"
+            app:startIconDrawable="@drawable/ic_paw_field"
+            app:startIconMinSize="@dimen/auth_field_icon_size"
+            app:startIconScaleType="centerInside">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edit_password"
+                style="@style/Widget.FindMe.TextInputEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/auth_password_hint"
+                android:inputType="textPassword"
+                android:importantForAutofill="yes"
+                android:autofillHints="password" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_login"
+            style="@style/Widget.FindMe.Button.Primary.Auth"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/auth_horizontal_margin"
+            android:layout_marginTop="@dimen/auth_password_to_login_gap"
+            android:layout_marginEnd="@dimen/auth_horizontal_margin"
+            android:text="@string/auth_login"
+            app:icon="@drawable/ic_paw_white"
+            app:iconGravity="textStart"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/input_layout_password" />
+
+        <TextView
+            android:id="@+id/text_sign_up"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/auth_horizontal_margin"
+            android:layout_marginTop="@dimen/auth_login_to_signup_gap"
+            android:layout_marginEnd="@dimen/auth_horizontal_margin"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="@dimen/auth_signup_min_height"
+            android:text="@string/auth_sign_up_prompt"
+            android:textAppearance="@style/TextAppearance.FindMe.AuthSignUp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/button_login" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

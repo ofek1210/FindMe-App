@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared (Figma-aligned aliases) -->
+    <dimen name="findme_primary_button_corner_radius">28dp</dimen>
+    <dimen name="findme_gap_24">24dp</dimen>
+    <dimen name="findme_logo_size_splash">96dp</dimen>
+    <dimen name="findme_logo_size_auth">64dp</dimen>
+    <dimen name="findme_logo_size_toolbar">32dp</dimen>
+
+    <!-- Splash node 1:47 -->
+    <dimen name="splash_horizontal_margin">32dp</dimen>
+    <dimen name="splash_button_height">56dp</dimen>
+    <dimen name="splash_button_bottom_margin">32dp</dimen>
+    <dimen name="splash_button_icon_gap">8dp</dimen>
+    <dimen name="splash_button_elevation">6dp</dimen>
+
+    <!-- Auth node 1:96 -->
+    <dimen name="auth_horizontal_margin">23.99dp</dimen>
+    <dimen name="auth_logo_margin_top">129.33dp</dimen>
+    <dimen name="auth_logo_to_title_gap">45.65dp</dimen>
+    <dimen name="auth_title_to_subtitle_gap">7.99dp</dimen>
+    <dimen name="auth_subtitle_to_form_gap">31.99dp</dimen>
+    <dimen name="auth_label_to_field_gap">7.99dp</dimen>
+    <dimen name="auth_field_height">49.35dp</dimen>
+    <dimen name="auth_field_corner_radius">14dp</dimen>
+    <dimen name="auth_field_stroke_width">0.69dp</dimen>
+    <dimen name="auth_field_icon_size">20dp</dimen>
+    <dimen name="auth_field_group_spacing">16dp</dimen>
+    <dimen name="auth_password_to_login_gap">23.99dp</dimen>
+    <dimen name="auth_login_button_height">55.99dp</dimen>
+    <dimen name="auth_login_button_icon_gap">7.99dp</dimen>
+    <dimen name="auth_login_button_elevation">4dp</dimen>
+    <dimen name="auth_login_to_signup_gap">16dp</dimen>
+    <dimen name="auth_signup_min_height">39.98dp</dimen>
+
+    <!-- Home node 1:505 + BottomNav 1:696 + FAB 1:722 -->
+    <dimen name="home_screen_bg_pad_bottom">24dp</dimen>
+    <dimen name="home_horizontal_margin">15.99dp</dimen>
+    <dimen name="home_header_height">68.01dp</dimen>
+    <dimen name="home_header_padding_start">23.99dp</dimen>
+    <dimen name="home_header_logo_title_gap">11.99dp</dimen>
+    <dimen name="home_header_elevation">4dp</dimen>
+    <dimen name="home_filters_height">192.06dp</dimen>
+    <dimen name="home_filters_padding_top">15.99dp</dimen>
+    <dimen name="home_section_vertical_gap">11.99dp</dimen>
+    <dimen name="home_label_to_field_gap">7.99dp</dimen>
+    <dimen name="home_search_field_height">49.35dp</dimen>
+    <dimen name="home_search_field_corner">11dp</dimen>
+    <dimen name="home_search_icon_size">20dp</dimen>
+    <dimen name="home_search_icon_margin_start">10.99dp</dimen>
+    <dimen name="home_search_text_padding_start">38dp</dimen>
+    <dimen name="home_radius_label_icon_size">16dp</dimen>
+    <dimen name="home_radius_label_gap">7.99dp</dimen>
+    <dimen name="home_chip_row_gap">7.99dp</dimen>
+    <dimen name="home_chip_height">42.72dp</dimen>
+    <dimen name="home_chip_corner">10dp</dimen>
+    <dimen name="home_chip_stroke">1.37dp</dimen>
+    <dimen name="home_feed_top_padding">15.99dp</dimen>
+    <dimen name="home_feed_vertical_gap">15.99dp</dimen>
+    <dimen name="home_card_corner_radius">16dp</dimen>
+    <dimen name="home_card_elevation">2dp</dimen>
+    <dimen name="home_card_image_height">191.99dp</dimen>
+    <dimen name="home_card_content_padding">15.99dp</dimen>
+    <dimen name="home_card_text_block_gap">11.99dp</dimen>
+    <dimen name="home_card_meta_icon_size">16dp</dimen>
+    <dimen name="home_card_meta_gap">7.99dp</dimen>
+    <dimen name="home_badge_height">35.97dp</dimen>
+    <dimen name="home_badge_padding_start">15.99dp</dimen>
+    <dimen name="home_badge_icon_gap">5.99dp</dimen>
+    <dimen name="home_badge_paw_size">16dp</dimen>
+    <dimen name="home_badge_corner">100dp</dimen>
+    <dimen name="home_fab_size">59.99dp</dimen>
+    <dimen name="home_fab_icon_size">28dp</dimen>
+    <dimen name="home_fab_margin_end">23.99dp</dimen>
+    <dimen name="home_fab_margin_bottom">23.99dp</dimen>
+    <dimen name="home_feed_padding_bottom">72dp</dimen>
+    <dimen name="home_fab_elevation">6dp</dimen>
+    <dimen name="home_bottom_nav_height">84.64dp</dimen>
+</resources>

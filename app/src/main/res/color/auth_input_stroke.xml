@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Default #D1D5DC; focused uses brand (Material pattern; Figma shows default stroke) -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/findme_primary" android:state_focused="true" />
+    <item android:color="@color/auth_input_border" />
+</selector>

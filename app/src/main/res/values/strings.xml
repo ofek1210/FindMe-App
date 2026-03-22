@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">FindMe</string>
+    <string name="splash_tagline">Helping lost pets find their way home</string>
+    <string name="splash_get_started">Get Started</string>
+    <string name="nav_splash">Splash</string>
+    <string name="nav_auth">Auth</string>
+
+    <!-- Auth 1:96 Figma -->
+    <string name="auth_welcome_title">Welcome Back</string>
+    <string name="auth_subtitle">Log in to continue</string>
+    <string name="auth_label_email">Email</string>
+    <string name="auth_label_password">Password</string>
+    <string name="auth_email_hint">your@email.com</string>
+    <string name="auth_password_hint">••••••••</string>
+    <string name="auth_login">Log In</string>
+    <string name="auth_sign_up_prompt">Don\'t have an account? Sign up</string>
+
+    <!-- Home 1:505 Figma -->
+    <string name="nav_home">Home</string>
+    <string name="home_search_area_label">Search Area</string>
+    <string name="home_search_area_value">Ramat Gan</string>
+    <string name="home_radius_label">Search Radius: %1$dkm</string>
+    <string name="home_search_radius_initial">Search Radius: 5km</string>
+    <string name="home_radius_1km">1km</string>
+    <string name="home_radius_5km">5km</string>
+    <string name="home_radius_10km">10km</string>
+    <string name="home_radius_20km">20km</string>
+    <string name="home_nav_home">Home</string>
+    <string name="home_nav_my_posts">My Posts</string>
+    <string name="home_nav_profile">Profile</string>
+    <string name="home_fab_content_description">Add post</string>
+    <string name="home_badge_lost">Lost</string>
+    <string name="home_badge_found">Found</string>
+</resources>

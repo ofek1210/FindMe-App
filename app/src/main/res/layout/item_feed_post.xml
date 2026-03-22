@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.FindMe.HomeFeedCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/home_feed_vertical_gap">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/home_card_image_height">
+
+            <ImageView
+                android:id="@+id/image_pet"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@null"
+                android:scaleType="centerCrop"
+                tools:background="@color/home_image_placeholder" />
+
+            <LinearLayout
+                android:id="@+id/badge_container"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/home_badge_height"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="11.99dp"
+                android:layout_marginEnd="11.99dp"
+                android:background="@drawable/bg_home_badge_lost"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/home_badge_padding_start"
+                android:paddingEnd="@dimen/home_badge_padding_start">
+
+                <ImageView
+                    android:layout_width="@dimen/home_badge_paw_size"
+                    android:layout_height="@dimen/home_badge_paw_size"
+                    android:contentDescription="@null"
+                    android:importantForAccessibility="no"
+                    app:srcCompat="@drawable/ic_paw_white" />
+
+                <TextView
+                    android:id="@+id/text_badge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/home_badge_icon_gap"
+                    android:textAppearance="@style/TextAppearance.FindMe.HomeBadge"
+                    tools:text="Lost" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/home_card_content_padding">
+
+            <TextView
+                android:id="@+id/text_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.FindMe.HomeCardTitle"
+                tools:text="Golden Retriever, very friendly, responds to &quot;Max&quot;" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/home_card_text_block_gap"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="@dimen/home_card_meta_icon_size"
+                    android:layout_height="@dimen/home_card_meta_icon_size"
+                    android:contentDescription="@null"
+                    app:srcCompat="@drawable/ic_paw_field"
+                    app:tint="@color/home_card_meta" />
+
+                <TextView
+                    android:id="@+id/text_location"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/home_card_meta_gap"
+                    android:layout_weight="1"
+                    android:textAppearance="@style/TextAppearance.FindMe.HomeCardMeta"
+                    tools:text="Central Park, Tel Aviv" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/home_card_text_block_gap"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="@dimen/home_card_meta_icon_size"
+                    android:layout_height="@dimen/home_card_meta_icon_size"
+                    android:contentDescription="@null"
+                    app:srcCompat="@drawable/ic_clock_small"
+                    app:tint="@color/home_card_time" />
+
+                <TextView
+                    android:id="@+id/text_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/home_card_meta_gap"
+                    android:textAppearance="@style/TextAppearance.FindMe.HomeCardTime"
+                    tools:text="2 hours ago" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

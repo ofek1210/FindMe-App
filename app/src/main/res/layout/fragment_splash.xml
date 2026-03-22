@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_gradient_background"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:id="@+id/branding"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@+id/button_get_started"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/image_logo"
+            android:layout_width="@dimen/findme_logo_size_splash"
+            android:layout_height="@dimen/findme_logo_size_splash"
+            android:contentDescription="@string/app_name"
+            app:srcCompat="@drawable/ic_findme_logo" />
+
+        <TextView
+            android:id="@+id/text_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/findme_gap_24"
+            android:text="@string/app_name"
+            android:textAppearance="@style/TextAppearance.FindMe.SplashTitle" />
+
+        <TextView
+            android:id="@+id/text_tagline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/findme_gap_24"
+            android:paddingStart="@dimen/splash_horizontal_margin"
+            android:paddingEnd="@dimen/splash_horizontal_margin"
+            android:text="@string/splash_tagline"
+            android:textAlignment="center"
+            android:textAppearance="@style/TextAppearance.FindMe.SplashSubtitle" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_get_started"
+        style="@style/Widget.FindMe.Button.Primary.Splash"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/splash_button_height"
+        android:layout_marginStart="@dimen/splash_horizontal_margin"
+        android:layout_marginEnd="@dimen/splash_horizontal_margin"
+        android:layout_marginBottom="@dimen/splash_button_bottom_margin"
+        android:text="@string/splash_get_started"
+        app:icon="@drawable/ic_paw_white"
+        app:iconGravity="textStart"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

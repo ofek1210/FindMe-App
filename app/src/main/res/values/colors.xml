@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Figma FindMe file — Splash node 1:47 (get_design_context) -->
+    <color name="findme_primary">#00BBA7</color>
+    <color name="findme_title">#00786F</color>
+    <color name="findme_body_muted">#4A5565</color>
+    <color name="splash_gradient_start">#F0FDFA</color>
+    <color name="splash_gradient_end">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Auth node 1:96 (get_design_context) -->
+    <color name="auth_headline">#101828</color>
+    <color name="auth_label">#364153</color>
+    <color name="auth_input_border">#D1D5DC</color>
+    <!-- Placeholder rgba(10,10,10,0.5) -->
+    <color name="auth_input_placeholder">#800A0A0A</color>
+    <color name="auth_signup">#009689</color>
+    <!-- Field PawIcon fill from Figma SVG -->
+    <color name="auth_field_paw">#00D5BE</color>
+
+    <!-- Home 1:505 -->
+    <color name="home_screen_bg">#F9FAFB</color>
+    <color name="home_label_muted">#4A5565</color>
+    <color name="home_search_border">#54000000</color>
+    <color name="home_search_text">#0A0A0A</color>
+    <color name="home_chip_border">#D1D5DC</color>
+    <color name="home_chip_bg">#FFFFFF</color>
+    <color name="home_chip_selected_bg">#F0FDFA</color>
+    <color name="home_chip_text">#4A5565</color>
+    <color name="home_chip_selected_text">#00786F</color>
+    <color name="home_card_title">#1E2939</color>
+    <color name="home_card_meta">#6A7282</color>
+    <color name="home_card_time">#99A1AF</color>
+    <color name="home_badge_lost">#FB2C36</color>
+    <color name="home_badge_found">#00C950</color>
+    <color name="home_bottom_nav_border">#E5E7EB</color>
+    <color name="home_bottom_nav_inactive">#99A1AF</color>
+    <color name="home_image_placeholder">#E5E7EB</color>
+</resources>
+
